@@ -1,5 +1,3 @@
-# Screenshots
-
 ![](https://github.com/Project-HAM/REIS/blob/develop/documentacao/screenshots/Reis%200.png)
 
 ![](https://github.com/Project-HAM/REIS/blob/develop/documentacao/screenshots/Reis%201.png)
