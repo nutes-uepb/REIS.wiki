@@ -8,3 +8,8 @@ Nossa proposta é armazenar em um perfil o acompanhamento de medições alguns d
  - Oxímetro de Pulso
  - Balança
  - Medidor de Pressão Arterial
+
+## Documentação
+ - [Projeto reisProjectWeb Javadoc](https://github.com/Project-HAM/REIS/blob/develop/documentacao/Javadocs/reisProjectWeb_Javadoc.rar)
+
+ - [Projeto reisComunicacaoSerial Javadoc](https://github.com/Project-HAM/REIS/blob/develop/documentacao/Javadocs/reisComunicacaoSerial_Javadoc.rar)
